@@ -140,7 +140,7 @@ A linter that drags in PyYAML to read five lines of frontmatter is bigger than t
 python3 -m unittest discover -s tests -t . -v
 ```
 
-48 tests: the frontmatter reader, every rule, discovery, scoring, and the CLI contract including the scaffolder. CI runs them on Linux, macOS and Windows across Python 3.8, 3.10 and 3.12.
+48 tests: the frontmatter reader, every rule, discovery, scoring, and the CLI contract including the scaffolder. CI runs them on Linux and macOS across Python 3.9, 3.10 and 3.12.
 
 ## License
 
